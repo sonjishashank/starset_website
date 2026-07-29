@@ -49,23 +49,6 @@ const values = [
 
 const teamMembers = [
   {
-    name: "Abdul Aziz Omer Shaik",
-    role: "Managing Director",
-    skills: ["Project Leadership", "Client Strategy", "Operations Management", "Business Development"],
-    specialty: "Leads company direction, oversees major projects, and drives client relationships with strategic execution.",
-    gradient: "from-[#1a0a2e] to-[#0a0014]",
-    accent: "#a78bfa",
-    image: "/Abdul Aziz.jpg",
-    about: "Abdul leads Starset's overall direction, managing project execution, client relationships, and new strategic initiatives. He ensures that every undertaking aligns with the company's standards for quality, performance, and long-term growth.",
-    focus: [
-      "Project Planning & Execution",
-      "Client Communication & Strategy",
-      "Operational Oversight",
-      "Business Development"
-    ],
-    projects: ["CampusChain", "Vehicle Handover System", "Velemegna Digital Platforms"]
-  },
-  {
     name: "Shashank Sonji",
     role: "Head of Development",
     skills: ["Backend Architecture", "Database Systems", "Tech Strategy", "Roadmapping"],
@@ -81,6 +64,23 @@ const teamMembers = [
       "System Security & Optimization"
     ],
     projects: ["CampusChain", "Vehicle Handover System", "Legacy System Modernization"]
+  },
+  {
+    name: "Abdul Aziz Omer Shaik",
+    role: "Managing Director",
+    skills: ["Project Leadership", "Client Strategy", "Operations Management", "Business Development"],
+    specialty: "Leads company direction, oversees major projects, and drives client relationships with strategic execution.",
+    gradient: "from-[#1a0a2e] to-[#0a0014]",
+    accent: "#a78bfa",
+    image: "/Abdul Aziz.jpg",
+    about: "Abdul leads Starset's overall direction, managing project execution, client relationships, and new strategic initiatives. He ensures that every undertaking aligns with the company's standards for quality, performance, and long-term growth.",
+    focus: [
+      "Project Planning & Execution",
+      "Client Communication & Strategy",
+      "Operational Oversight",
+      "Business Development"
+    ],
+    projects: ["CampusChain", "Vehicle Handover System", "Velemegna Digital Platforms"]
   },
   {
     name: "Vishnukanth Rajendra Panchal",
@@ -115,23 +115,6 @@ const teamMembers = [
       "User Experience Strategy"
     ],
     projects: ["Velemegna Websites", "Social-Sphere Platform", "CampusChain UI"]
-  },
-  {
-    name: "Shradha Biradar",
-    role: "Frontend & QA Engineer",
-    skills: ["Frontend Development", "Interface Testing", "User Validation", "UI Implementation"],
-    specialty: "Bridges design and engineering through frontend execution and quality assurance testing.",
-    gradient: "from-[#2e1a0a] to-[#1a0a00]",
-    accent: "#fb923c",
-    image: "/Shradha Biradar.jpg",
-    about: "Shradha works at the intersection of frontend development and quality assurance. She ensures user interfaces are implemented accurately while validating system functionality and performance through structured testing.",
-    focus: [
-      "Frontend Implementation",
-      "UI Testing & Validation",
-      "User Flow Optimization",
-      "Functional Verification"
-    ],
-    projects: ["CampusChain", "Velemegna Platforms", "Internal Business Systems"]
   },
   {
     name: "Riyan Shakeb",
